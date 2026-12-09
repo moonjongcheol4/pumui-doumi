@@ -1,0 +1,6 @@
+PySide6
+openpyxl
+pymupdf
+xlrd
+xlwt
+xlutils
